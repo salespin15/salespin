@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Salespin</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+body{background:#f9fbff;color:#333;text-align:center;}
+
+/* Navbar */
+nav{position:fixed;top:0;width:100%;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:0.8rem 2rem;box-shadow:0 2px 6px rgba(0,0,0,0.1);z-index:1000;flex-wrap:wrap;}
+nav .logo{display:flex;align-items:center;}
+nav .logo img{height:70px;margin-right:12px;}
+nav .logo span{font-size:2.2rem;font-weight:700;color:#00a6e3;letter-spacing:0.5px;}
+nav ul{list-style:none;display:flex;gap:1.5rem;flex-wrap:wrap;}
+nav a{text-decoration:none;color:#333;font-weight:500;transition:color 0.3s;}
+nav a:hover,nav a.active{color:#00a6e3;}
+
+section{padding:4rem 2rem;display:flex;flex-direction:column;justify-content:center;align-items:center;}
+#home{padding-top:6rem;}
+#home img{width:60%;max-width:650px;margin:3rem 0 1rem;border-radius:12px;}
+#home p{max-width:750px;font-size:1.05rem;line-height:1.5;text-align:justify;margin-bottom:2rem;}
+
+/* Services */
+#services h2{margin-bottom:1.5rem;}
+#services .services{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0.5rem;
+  width:100%;
+  justify-items:center;
+}
+.service{
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:center;
+  width:100%;
+  max-width:300px;
+  height:400px;
+  padding:1rem;
+  border-radius:12px;
+  border:1px solid #cce6ff;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  text-align:left;
+  overflow:hidden;
+  transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.service:hover{
+  transform:translateY(-10px) scale(1.05);
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+  border-color:#00a6e3;
+}
+.service img{width:100%;height:140px;object-fit:cover;border-radius:10px;margin-bottom:0.8rem;}
+.service h3{color:#00a6e3;font-size:1.2rem;margin-bottom:0.5rem;}
+.service ul{padding-left:20px;font-size:0.85rem;flex-grow:1;overflow-y:auto;}
+
+/* Leadership */
+#leadership h2{margin-bottom:1rem;}
+.leaders{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;}
+.leader{
+  width:230px;
+  background:#fff;
+  padding:1rem;
+  border-radius:12px;
+  border:1px solid #cce6ff;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  margin-bottom:1rem;
+}
+.leader:hover{
+  transform:translateY(-8px) scale(1.03);
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+  border-color:#00a6e3;
+}
+.leader img{width:160px;height:160px;object-fit:cover;border-radius:50%;margin-bottom:0.5rem;border:3px solid #00a6e3;}
+.leader h3{margin-bottom:0.2rem;color:#00a6e3;}
+.leader p{font-size:0.9rem;margin-bottom:0.5rem;}
+.leader a img{width:30px;height:30px;border-radius:6px;}
+
+/* Contact */
+#contact h2{margin-bottom:0.5rem;}
+.contact-info p{margin:0.2rem 0;}
+.social-links{margin-top:0.5rem;}
+.social-links a{margin:0 10px;display:inline-block;}
+.social-links img{width:35px;height:35px;border-radius:8px;}
+
+footer{padding:1rem;background:#fff;box-shadow:0 -2px 6px rgba(0,0,0,0.1);}
+
+/* Responsive Adjustments */
+@media(max-width:992px){
+  #services .services{grid-template-columns:repeat(2,1fr);}
+  .service{height:400px;}
+}
+@media(max-width:600px){
+  #services .services{grid-template-columns:1fr;}
+  .service{height:400px;margin-bottom:1rem;}
+  #home img{width:90%;}
+  nav ul{gap:1rem;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="salespin_logo.jpeg" alt="Salespin Logo">
+    <span>Salespin</span>
+  </div>
+  <ul>
+    <li><a href="#home" class="nav-link active">Home</a></li>
+    <li><a href="#services" class="nav-link">Services</a></li>
+    <li><a href="#leadership" class="nav-link">Leadership</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <img src="team.jpg" alt="Team Salespin">
+  <p>
+    As a 360 degree marketing services, Salespin is a business to business (B2B) 
+    Sales & Marketing Solution company. Salespin provides result oriented Demand 
+    Generation Services. These include Account based marketing, lead generation, 
+    contact generation, List Building, profiling services, Sales consulting and 
+    building sales plans.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="service">
+      <img src="lead.jpg" alt="Lead Generation">
+      <h3>Lead Generation</h3>
+      <ul>
+        <li>Augment net new customer acquisition</li>
+        <li>Multi-process lead generation</li>
+        <li>Qualified sales leads</li>
+        <li>Nurture brand new and existing revenue sources</li>
+        <li>Streamline sales channels</li>
+      </ul>
+    </div>
+    <div class="service">
+      <img src="audience.jpg" alt="Audience Generation">
+      <h3>Audience Generation</h3>
+      <ul>
+        <li>Generate the right participants for business events or seminars</li>
+        <li>Execute sales oriented plans</li>
+        <li>Drive only profiled audiences</li>
+      </ul>
+    </div>
+    <div class="service">
+      <img src="contact.jpg" alt="Contact Discovery">
+      <h3>Contact Discovery</h3>
+      <ul>
+        <li>Identify and clout the technology to explore net new customer database</li>
+        <li>Increase market diameter and customer reach</li>
+        <li>Generate maximum sales impact by getting more contacts</li>
+      </ul>
+    </div>
+    <div class="service">
+      <img src="datac.png" alt="Database Cleaning">
+      <h3>Database Cleaning</h3>
+      <ul>
+        <li>Eliminate the data redundancies</li>
+        <li>Automation-driven data validation and verification</li>
+        <li>Appreciate data intelligence for revenue growth</li>
+      </ul>
+    </div>
+    <div class="service">
+      <img src="account.png" alt="Account Profiling">
+      <h3>Account Profiling</h3>
+      <ul>
+        <li>Classify & Analyse account information</li>
+        <li>Technology eco-system identification</li>
+        <li>Embellish the database with information rich vision</li>
+      </ul>
+    </div>
+    <div class="service">
+      <img src="sw.jpg" alt="Software Development">
+      <h3>Software Development</h3>
+      <ul>
+        <li>Website Development</li>
+        <li>Digital Marketing</li>
+        <li>ERP Solutions</li>
+        <li>E-Commerce Solutions</li>
+        <li>Infrastructure Management</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="leadership">
+  <h2>Leadership</h2>
+  <div class="leaders">
+    <div class="leader">
+      <img src="anil.jpg" alt="Anil Pujari">
+      <h3>Anil Pujari</h3>
+      <p>Co-founder & Director</p>
+      <a href="https://in.linkedin.com/in/anil-pujari-145705369" target="_blank">
+        <img src="linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+    <div class="leader">
+      <img src="parag.jpg" alt="Parag Awale">
+      <h3>Parag Awale</h3>
+      <p>Co-founder & Director</p>
+      <a href="https://www.linkedin.com/in/parag-awale-54143010" target="_blank">
+        <img src="linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-info">
+    <p>📞 9890712571</p>
+    <p><strong>Hours:</strong> Mon - Fri: 9am - 5pm | Sat - Sun: Closed</p>
+  </div>
+  <div class="social-links">
+    <a href="mailto:info@salespin.com"><img src="email.png" alt="Email"></a>
+    <a href="https://in.linkedin.com/company/salespin" target="_blank"><img src="linkedin.png" alt="LinkedIn"></a>
+    <a href="https://www.facebook.com/people/Salespin/61576371089024/#" target="_blank"><img src="fb.png" alt="Facebook"></a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Salespin. All Rights Reserved.</p>
+</footer>
+
+<script>
+const sections=document.querySelectorAll("section");
+const navLinks=document.querySelectorAll(".nav-link");
+window.addEventListener("scroll",()=>{
+  let current="";
+  sections.forEach(section=>{
+    const sectionTop=section.offsetTop-100;
+    if(pageYOffset>=sectionTop){current=section.getAttribute("id");}
+  });
+  navLinks.forEach(link=>{
+    link.classList.remove("active");
+    if(link.getAttribute("href")==="#"+current){link.classList.add("active");}
+  });
+});
+</script>
+</body>
+</html>
